@@ -1,0 +1,71 @@
+{
+  "beaconO22": "438",
+  "info": {
+    "totalResultsLocal": 23,
+    "totalResultsPC": 0,
+    "total": 23,
+    "first": 1,
+    "last": 10
+  },
+  "highlights": {
+    "termsUnion": ["python", "Python", "Pythons"],
+    "subject": ["python", "Python"],
+    "title": ["Python", "Pythons"]
+  },
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://na05.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990000685930204803",
+      "pnx": {
+        "display": {
+          "type": ["book"],
+          "title": ["Python; a study of Delphic myth and its origins"],
+          "creator": ["Fontenrose, Joseph Eddy$$QFontenrose, Joseph Eddy, 1903-1986"],
+          "publisher": ["New York, Biblio & Tannen"],
+          "creationdate": ["1974"],
+          "language": ["eng"],
+          "subject": ["Dragons", "Mythology, Greek", "Delphian oracle"],
+          "mms": ["990000685930204803"]
+        },
+        "control": {
+          "recordid": ["alma990000685930204803"],
+          "sourcerecordid": ["990000685930204803"],
+          "sourceid": ["alma"]
+        },
+        "addata": {
+          "au": ["Fontenrose, Joseph Eddy, 1903-1986"],
+          "date": ["1974"],
+          "isbn": ["081960285X", "9780819602855"],
+          "oclcid": ["(ocolc)814394"],
+          "lccn": ["70162299"],
+          "pub": ["New York, Biblio & Tannen"]
+        },
+        "sort": {},
+        "facets": {}
+      },
+      "delivery": {
+        "bestlocation": {},
+        "holding": [
+          {
+            "availabilityStatus": "available",
+            "mainLocation": "Lockwood Library",
+            "subLocation": "Lockwood Library General Collection",
+            "callNumber": "GR830.D7 F6 1974",
+            "libraryCode": "LOCKWD",
+            "subLocationCode": "STACKS",
+            "stackMapUrl": "https://library.buffalo.edu/use/floor-plans/lockwood.html"
+          }
+        ],
+        "deliveryCategory": ["Alma-P"],
+        "serviceMode": ["ovp"],
+        "availability": ["available_in_library"],
+        "GetIt1": []
+      },
+      "enrichment": {
+        "virtualBrowseObject": {},
+        "bibVirtualBrowseObject": {}
+      }
+    }
+  ]
+}

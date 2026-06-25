@@ -1,0 +1,29 @@
+{
+  "info": {
+    "totalResultsLocal": 1,
+    "total": 1,
+    "first": 1,
+    "last": 1
+  },
+  "docs": [
+    {
+      "context": "L",
+      "pnx": {
+        "display": {
+          "type": ["book"],
+          "title": ["Python; a study of Delphic myth and its origins"],
+          "creator": ["Fontenrose, Joseph Eddy"],
+          "creationdate": ["1974"]
+        },
+        "control": {
+          "recordid": ["alma990000685930204803"],
+          "sourcerecordid": ["990000685930204803"]
+        },
+        "addata": {
+          "au": ["Fontenrose, Joseph Eddy, 1903-1986"],
+          "date": ["1974"]
+        }
+      }
+    }
+  ]
+}

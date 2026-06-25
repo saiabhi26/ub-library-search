@@ -1,0 +1,49 @@
+{
+  "info": {
+    "totalResultsLocal": 412,
+    "total": 412,
+    "first": 1,
+    "last": 10
+  },
+  "highlights": {
+    "termsUnion": ["attention", "mindfulness"]
+  },
+  "docs": [
+    {
+      "context": "PC",
+      "@id": "https://na05.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/PC/cdi_proquest_journals_attention_mindfulness_001",
+      "pnx": {
+        "display": {
+          "type": ["article"],
+          "title": ["Attention and Mindfulness: A Review of Cognitive Mechanisms"],
+          "creator": ["Smith, Jane A.", "Lee, Robert"],
+          "creationdate": ["2022"],
+          "language": ["eng"],
+          "subject": ["Attention", "Mindfulness", "Cognitive psychology"]
+        },
+        "control": {
+          "recordid": ["cdi_proquest_journals_attention_mindfulness_001"],
+          "sourcerecordid": ["attention_mindfulness_001"],
+          "sourceid": ["proquest"]
+        },
+        "addata": {
+          "au": ["Smith, Jane A.", "Lee, Robert"],
+          "date": ["2022"],
+          "issn": ["1234-5678"],
+          "abstract": ["A review of cognitive mechanisms underlying attention and mindfulness practices."]
+        },
+        "sort": {},
+        "facets": {}
+      },
+      "delivery": {
+        "holding": [],
+        "deliveryCategory": ["Alma-E"],
+        "serviceMode": ["Viewit"],
+        "availability": ["available_online"],
+        "GetIt1": [
+          {"link": "https://doi.org/10.1234/example.attention.2022"}
+        ]
+      }
+    }
+  ]
+}

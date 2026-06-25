@@ -1,0 +1,57 @@
+{
+  "info": {
+    "totalResultsLocal": 5,
+    "total": 5,
+    "first": 1,
+    "last": 5
+  },
+  "highlights": {
+    "termsUnion": ["javascript", "JavaScript"]
+  },
+  "docs": [
+    {
+      "context": "L",
+      "@id": "https://na05.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990012345670204803",
+      "pnx": {
+        "display": {
+          "type": ["book"],
+          "title": ["JavaScript: The Definitive Guide"],
+          "creator": ["Flanagan, David$$QFlanagan, David"],
+          "publisher": ["Sebastopol, CA: O'Reilly Media"],
+          "creationdate": ["2020"],
+          "language": ["eng"],
+          "subject": ["JavaScript (Computer program language)"],
+          "mms": ["990012345670204803"]
+        },
+        "control": {
+          "recordid": ["alma990012345670204803"],
+          "sourcerecordid": ["990012345670204803"],
+          "sourceid": ["alma"]
+        },
+        "addata": {
+          "au": ["Flanagan, David"],
+          "date": ["2020"],
+          "isbn": ["9781491952023"],
+          "pub": ["Sebastopol, CA: O'Reilly Media"]
+        },
+        "sort": {},
+        "facets": {}
+      },
+      "delivery": {
+        "holding": [
+          {
+            "availabilityStatus": "available",
+            "mainLocation": "Lockwood Library",
+            "subLocation": "Lockwood Library General Collection",
+            "callNumber": "QA76.73.J39 F593 2020",
+            "stackMapUrl": "https://library.buffalo.edu/use/floor-plans/lockwood.html"
+          }
+        ],
+        "deliveryCategory": ["Alma-P"],
+        "serviceMode": ["ovp"],
+        "availability": ["available_in_library"],
+        "GetIt1": []
+      }
+    }
+  ]
+}
