@@ -29,7 +29,7 @@ My Account, or any other authenticated workflow.
 ## Project structure
 
 ```txt
-ub-library-mcp-python/
+ub-library-search/
   pyproject.toml
   README.md
   src/
